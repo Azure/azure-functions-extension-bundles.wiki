@@ -11,7 +11,7 @@ You may need to create a custom version of extension bundle for number of scenar
     - [Readme.md](https://github.com/Azure/azure-functions-extension-bundles/blob/v2.x/README.md)
     - [Build steps](https://github.com/Azure/azure-functions-extension-bundles/tree/v2.x#build-steps)
 3. Build the branch to confirm your build setup works as expected.
-4. Update the id and version property from [extension.json](https://github.com/Azure/azure-functions-extension-bundles/blob/v2.x/src/Microsoft.Azure.Functions.ExtensionBundle/bundleConfig.json) file to match your expectations. Extension bundle follows NuGet package versioning scheme. Checkout this [page](https://docs.microsoft.com/en-us/nuget/concepts/package-versioning) for more information in versioning schema
+4. Update the Bundle id and version property to the custom id and version in [bundleConfig.json](https://github.com/Azure/azure-functions-extension-bundles/blob/v2.x/src/Microsoft.Azure.Functions.ExtensionBundle/bundleConfig.json) file to match your expectations. Extension bundle follows NuGet package versioning scheme. Checkout this [page](https://docs.microsoft.com/en-us/nuget/concepts/package-versioning) for more information in versioning schema
 5. Build again to confirm the changes took effect
 6. Follow the [steps](https://github.com/Azure/azure-functions-extension-bundles/tree/v2.x#add-extension-to-a-extension-bundle) here to add remove an extension
 
